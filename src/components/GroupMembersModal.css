@@ -1,0 +1,246 @@
+.group-modal {
+  width: 100%;
+  max-width: 448px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 25px 50px -12px rgba(44, 107, 89, 0.22);
+  border: 1px solid #e2ece9;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  max-height: 85vh;
+}
+
+.group-modal-header {
+  padding: 16px;
+  border-bottom: 1px solid #edf3f1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f4f8f7;
+}
+
+.group-modal-header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.group-modal-icon {
+  color: #3e8974;
+}
+
+.group-modal-title {
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.group-modal-subtitle {
+  font-size: 11px;
+  color: #64748b;
+  margin: 0;
+}
+
+.group-modal-body {
+  padding: 16px;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.group-section-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 8px 0;
+}
+
+.group-card-list {
+  border: 1px solid #e2ece9;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.group-member-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #edf3f1;
+}
+
+.group-member-row:last-child {
+  border-bottom: none;
+}
+
+.group-member-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.group-member-avatar-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.group-member-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #f4f8f7;
+  object-fit: cover;
+}
+
+.group-member-avatar-sm {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #f4f8f7;
+  object-fit: cover;
+}
+
+.group-member-online-dot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #10b981;
+  border: 2px solid #ffffff;
+}
+
+.group-member-info {
+  min-width: 0;
+}
+
+.group-member-name-row {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.group-admin-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background-color: #fffbeb;
+  color: #b45309;
+  font-weight: 500;
+}
+
+.group-member-email {
+  font-size: 11px;
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.group-remove-btn {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #e11d48;
+  background-color: #fff1f2;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.group-remove-btn:hover:not(:disabled) {
+  background-color: #ffe4e6;
+}
+
+.group-remove-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.group-search-wrap {
+  margin-bottom: 8px;
+}
+
+.group-add-btn {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #2c6b59;
+  background-color: #e6f4f0;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.group-add-btn:hover:not(:disabled) {
+  background-color: #cde8e0;
+}
+
+.group-add-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.group-modal-footer {
+  padding: 12px;
+  border-top: 1px solid #edf3f1;
+  background-color: #f4f8f7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.group-role-note {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.group-leave-btn {
+  padding: 8px 14px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #e11d48;
+  background-color: #fff1f2;
+  border: 1px solid #fecdd3;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.group-leave-btn:hover:not(:disabled) {
+  background-color: #ffe4e6;
+}
+
+.group-leave-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

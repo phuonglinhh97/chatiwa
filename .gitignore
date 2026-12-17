@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Build output
+dist/
+
+# Environment & uploads
+server/.env
+server/uploads/
+
+# Report templates (khong push len GitHub)
+project_template/
+project_template__1_/
