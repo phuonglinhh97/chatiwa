@@ -155,7 +155,7 @@ export default function AuthModal() {
 
           {/* Test Account 1-Click */}
           <div className="auth-demo-section">
-            <p className="auth-demo-title">Tài khoản test nhanh (1-Click đăng nhập)</p>
+            <p className="auth-demo-title">Test Accounts</p>
             <div className="auth-demo-grid">
               {DEMO_ACCOUNTS.map((acc) => (
                 <button
